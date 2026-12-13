@@ -51,6 +51,9 @@ return [
     'reviews_dots'    => 'Reviews',
     'reviews_aria'    => 'Klantenrecensies',
     'reviews_stars_label' => ':rating van 5 sterren',
+    'reviews_translated_from' => [
+        'fr' => 'Vertaald uit het Frans',
+    ],
 
     // Location section
     'location_eyebrow'   => 'Locatie',

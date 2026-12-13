@@ -4,7 +4,7 @@ return [
     'enabled' => true,
 
     'google_rating' => 4.9,
-    'google_count'  => 7,
+    'google_count'  => 9,
 
     'handelsgids_rating' => 4.2,
     'handelsgids_count'  => 1,
@@ -18,9 +18,38 @@ return [
 
     /*
      * Reviews are manually configured. They are not automatically synced
-     * from Google or any external platform.
+     * from Google or any external platform. Newest first; each reviewer
+     * only once (guarded by tests/Feature/ReviewsSectionTest.php).
+     *
+     * Per item:
+     * - 'text'            string, or a list of strings for multiple paragraphs
+     *                     (null = rating only, not shown in the carousel)
+     * - 'translated_from' optional language code of the original review when
+     *                     'text' is a translation; shows a "translated from"
+     *                     note (labels: reviews_translated_from in lang/{nl,fr,en}/site.php)
+     * - 'service'         optional service tag from Google (informational only,
+     *                     not displayed)
      */
     'items' => [
+        [
+            'name'            => 'José ABAD VILLANUEVA',
+            'rating'          => 5,
+            'source'          => 'Google',
+            'date_label'      => null,
+            'translated_from' => 'fr',
+            'text'            => [
+                'Als architect heb ik voor de tweede keer gebruikgemaakt van hun diensten. Het werk is bijna perfect, met oog voor detail. En dat alles voor een prijs die niet veel verschilt van die van "turnkey"-bedrijven... Andere recensies bevestigen wat ik heb gezegd.',
+                'En voor degenen die hier nog niet bekend mee zijn: laat hen eerst adviseren en vervolgens de installatie uitvoeren. Je zult het resultaat zien. Nogmaals bedankt, Steve en Tineke. 😊',
+            ],
+        ],
+        [
+            'name'       => 'Wietse Nauwelaerts',
+            'rating'     => 5,
+            'source'     => 'Google',
+            'date_label' => null,
+            'service'    => 'Houtfreeswerk op maat',
+            'text'       => 'Steve en zijn team zijn old-skool in de goeie zin van het woord. Ze kennen hun stiel en leveren top kwaliteit. Een aanrader.',
+        ],
         [
             'name'       => 'Annick Hendrickx',
             'rating'     => 5,

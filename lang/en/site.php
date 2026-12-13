@@ -51,6 +51,9 @@ return [
     'reviews_dots'    => 'Reviews',
     'reviews_aria'    => 'Client reviews',
     'reviews_stars_label' => ':rating out of 5 stars',
+    'reviews_translated_from' => [
+        'fr' => 'Translated from French',
+    ],
 
     // Location section
     'location_eyebrow'   => 'Location',

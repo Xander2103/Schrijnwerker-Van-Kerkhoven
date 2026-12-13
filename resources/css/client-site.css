@@ -1163,6 +1163,10 @@
       font-style: italic;
       margin: 0;
     }
+
+    p + p {
+      margin-top: 0.75em;
+    }
   }
 
   .review-footer {
@@ -1184,6 +1188,12 @@
     background-color: var(--color-secondary);
     color: var(--color-text-light);
     border: 1px solid var(--color-border);
+  }
+
+  .review-translated {
+    @apply text-xs;
+    color: var(--color-text-light);
+    font-style: italic;
   }
 
   .review-controls {

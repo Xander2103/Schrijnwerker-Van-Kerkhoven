@@ -68,7 +68,9 @@
                         </div>
 
                         <blockquote class="review-text">
-                            <p>{{ $review['text'] }}</p>
+                            @foreach((array) $review['text'] as $paragraph)
+                                <p>{{ $paragraph }}</p>
+                            @endforeach
                         </blockquote>
 
                         <footer class="review-footer">
@@ -79,6 +81,10 @@
                             @endif
                             @if(!empty($review['source']))
                                 <span class="review-source-badge">{{ $review['source'] }}</span>
+                            @endif
+                            @php $translatedKey = 'site.reviews_translated_from.' . ($review['translated_from'] ?? ''); @endphp
+                            @if(!empty($review['translated_from']) && \Illuminate\Support\Facades\Lang::has($translatedKey))
+                                <span class="review-translated">{{ __($translatedKey) }}</span>
                             @endif
                         </footer>
                     </article>
