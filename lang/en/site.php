@@ -41,19 +41,7 @@ return [
     'cta_heading' => 'Ready for your project?',
     'cta_desc'    => 'From first idea to finished product — we guide every project from design to installation from our own workshop in Huldenberg.',
 
-    // Reviews section
-    'reviews_eyebrow' => 'Client reviews',
-    'reviews_heading' => 'What our clients say',
-    'reviews_intro'   => 'Honest work, satisfied clients — read what others say about our joinery.',
-    'reviews_write'   => 'Write a review on Google',
-    'reviews_prev'    => 'Previous review',
-    'reviews_next'    => 'Next review',
-    'reviews_dots'    => 'Reviews',
-    'reviews_aria'    => 'Client reviews',
-    'reviews_stars_label' => ':rating out of 5 stars',
-    'reviews_translated_from' => [
-        'fr' => 'Translated from French',
-    ],
+    // Reviews section: labels and translations live in lang/en/reviews.php
 
     // Location section
     'location_eyebrow'   => 'Location',

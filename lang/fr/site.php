@@ -41,19 +41,7 @@ return [
     'cta_heading' => 'Prêt pour votre projet ?',
     'cta_desc'    => 'De la première idée à la finition — nous accompagnons chaque projet de la conception à la pose depuis notre propre atelier à Huldenberg.',
 
-    // Reviews section
-    'reviews_eyebrow' => 'Avis clients',
-    'reviews_heading' => 'Ce que disent nos clients',
-    'reviews_intro'   => 'Un travail honnête, des clients satisfaits — découvrez ce que d\'autres disent de notre menuiserie.',
-    'reviews_write'   => 'Rédiger un avis sur Google',
-    'reviews_prev'    => 'Avis précédent',
-    'reviews_next'    => 'Avis suivant',
-    'reviews_dots'    => 'Avis',
-    'reviews_aria'    => 'Avis des clients',
-    'reviews_stars_label' => ':rating sur 5 étoiles',
-    'reviews_translated_from' => [
-        'fr' => 'Traduit du français',
-    ],
+    // Reviews section: labels and translations live in lang/fr/reviews.php
 
     // Location section
     'location_eyebrow'   => 'Localisation',

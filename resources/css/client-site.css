@@ -1119,6 +1119,7 @@
 
   .review-card {
     display: none;
+    flex-direction: column;
     @apply p-8 rounded-2xl;
     background-color: var(--color-bg);
     border: 1px solid var(--color-border);
@@ -1126,8 +1127,31 @@
   }
 
   .review-card.is-active {
-    display: block;
+    display: flex;
     animation: reviewFadeIn 0.45s ease both;
+  }
+
+  /* From 640px up, all cards share one grid cell, so the track is exactly as
+     tall as the longest review in the current language and width: the card
+     frame stays the same and the controls no longer jump between slides.
+     Hidden cards use visibility (not display) so they still count for the
+     height. Below 640px the longest review is so much taller than the rest
+     that reserving its height would leave mostly empty cards, so phones keep
+     the content height. */
+  @media (min-width: 640px) {
+    .review-track {
+      display: grid;
+    }
+
+    .review-card {
+      grid-area: 1 / 1;
+      display: flex;
+      visibility: hidden;
+    }
+
+    .review-card.is-active {
+      visibility: visible;
+    }
   }
 
   @keyframes reviewFadeIn {
@@ -1171,6 +1195,7 @@
 
   .review-footer {
     @apply flex flex-wrap items-center gap-2;
+    margin-top: auto;
   }
 
   .review-author {
@@ -1188,12 +1213,6 @@
     background-color: var(--color-secondary);
     color: var(--color-text-light);
     border: 1px solid var(--color-border);
-  }
-
-  .review-translated {
-    @apply text-xs;
-    color: var(--color-text-light);
-    font-style: italic;
   }
 
   .review-controls {

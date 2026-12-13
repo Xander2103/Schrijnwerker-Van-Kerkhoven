@@ -41,19 +41,7 @@ return [
     'cta_heading' => 'Klaar voor uw project?',
     'cta_desc'    => 'Van eerste idee tot afwerking — wij begeleiden elk project van ontwerp tot plaatsing vanuit ons eigen werkhuis in Huldenberg.',
 
-    // Reviews section
-    'reviews_eyebrow' => 'Klantervaringen',
-    'reviews_heading' => 'Wat onze klanten zeggen',
-    'reviews_intro'   => 'Eerlijk werk, tevreden klanten — bekijk wat anderen over ons schrijnwerk vertellen.',
-    'reviews_write'   => 'Schrijf een review op Google',
-    'reviews_prev'    => 'Vorige review',
-    'reviews_next'    => 'Volgende review',
-    'reviews_dots'    => 'Reviews',
-    'reviews_aria'    => 'Klantenrecensies',
-    'reviews_stars_label' => ':rating van 5 sterren',
-    'reviews_translated_from' => [
-        'fr' => 'Vertaald uit het Frans',
-    ],
+    // Reviews section: labels and translations live in lang/nl/reviews.php
 
     // Location section
     'location_eyebrow'   => 'Locatie',
